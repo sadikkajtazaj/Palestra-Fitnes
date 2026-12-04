@@ -16,10 +16,19 @@ body {
 }
 
 .logo {
-  color: #ff6b00;
+  color: #ffffff;
   font-size: 24px;
   font-weight: bold;
   text-decoration: none;
+}
+
+.logo strong {
+  color: #ff6b00;
+}
+
+.logo span {
+  color: #ff6b00;
+  font-size: 14px;
 }
 
 .nav-links {

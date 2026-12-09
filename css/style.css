@@ -16,10 +16,19 @@ body {
 }
 
 .logo {
-  color: #ff6b00;
+  color: #ffffff;
   font-size: 24px;
   font-weight: bold;
   text-decoration: none;
+}
+
+.logo strong {
+  color: #ff6b00;
+}
+
+.logo span {
+  color: #ff6b00;
+  font-size: 14px;
 }
 
 .nav-links {
@@ -45,4 +54,63 @@ footer {
   color: #ffffff;
   text-align: center;
   padding: 20px;
+}
+
+/* Butoni */
+.btn {
+  display: inline-block;
+  background-color: #ff6b00;
+  color: #ffffff;
+  padding: 12px 28px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #e05e00;
+}
+
+/* Seksioni kryesor (hero) */
+.hero {
+  background-color: #2b2b2b;
+  color: #ffffff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-top: 0;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+/* Përparësitë */
+.perparesite {
+  padding: 50px 40px;
+  text-align: center;
+}
+
+.perparesite-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.perparesi {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  flex: 1;
+  max-width: 300px;
+  border-top: 4px solid #ff6b00;
+}
+
+.perparesi h3 {
+  color: #ff6b00;
 }

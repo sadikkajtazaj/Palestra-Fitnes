@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Fitness 24/7 - Regjistrohu</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo"><strong>ONE</strong> Fitness <span>24/7</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="klasat.html">Klasat</a></li>
+        <li><a href="trajneret.html">Trajnerët</a></li>
+        <li><a href="orari.html">Orari</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="forma-container">
+      <h1>Krijo llogari</h1>
+      <form class="forma">
+        <label for="emri">Emri dhe mbiemri</label>
+        <input type="text" id="emri" name="emri" placeholder="Emri Mbiemri" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="emri@shembull.com" required>
+
+        <label for="password">Fjalëkalimi</label>
+        <input type="password" id="password" name="password" placeholder="Të paktën 8 karaktere" minlength="8" required>
+
+        <label for="datelindja">Data e lindjes</label>
+        <input type="date" id="datelindja" name="datelindja">
+
+        <p>Gjinia</p>
+        <div class="radio-grup">
+          <input type="radio" id="mashkull" name="gjinia" value="mashkull">
+          <label for="mashkull">Mashkull</label>
+          <input type="radio" id="femer" name="gjinia" value="femer">
+          <label for="femer">Femër</label>
+        </div>
+
+        <label for="paketa">Paketa e anëtarësimit</label>
+        <select id="paketa" name="paketa" required>
+          <option value="">-- Zgjidh paketën --</option>
+          <option value="mujore">Mujore - 25€</option>
+          <option value="3mujore">3-mujore - 65€</option>
+          <option value="vjetore">Vjetore - 220€</option>
+        </select>
+
+        <p>Klasat që të interesojnë</p>
+        <div class="checkbox-grup">
+          <input type="checkbox" id="yoga" name="klasat" value="yoga">
+          <label for="yoga">Yoga</label>
+          <input type="checkbox" id="hiit" name="klasat" value="hiit">
+          <label for="hiit">HIIT</label>
+          <input type="checkbox" id="spinning" name="klasat" value="spinning">
+          <label for="spinning">Spinning</label>
+          <input type="checkbox" id="boks" name="klasat" value="boks">
+          <label for="boks">Boks</label>
+        </div>
+
+        <div class="checkbox">
+          <input type="checkbox" id="kushtet" name="kushtet" required>
+          <label for="kushtet">Pajtohem me kushtet e përdorimit</label>
+        </div>
+
+        <button type="submit" class="btn">Regjistrohu</button>
+      </form>
+      <p>Ke llogari? <a href="login.html">Hyr këtu</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 One Fitness 24/7. Të gjitha të drejtat e rezervuara.</p>
+  </footer>
+</body>
+</html>

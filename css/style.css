@@ -239,3 +239,68 @@ footer {
 .forma-container a {
   color: #ff6b00;
 }
+
+/* ===== TABLET (deri në 1024px) ===== */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  .perparesite-container {
+    flex-wrap: wrap;
+  }
+
+  .perparesi,
+  .karta {
+    flex: 1 1 40%;
+  }
+}
+
+/* ===== TELEFON (deri në 600px) ===== */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero h1 {
+    font-size: 26px;
+  }
+
+  .hero {
+    padding: 50px 15px;
+  }
+
+  .perparesite {
+    padding: 30px 15px;
+  }
+
+  .karta-container {
+    padding: 15px;
+  }
+
+  .perparesi,
+  .karta {
+    flex: 1 1 100%;
+    max-width: none;
+  }
+
+  .stat {
+    flex: 1 1 40%;
+    margin-bottom: 20px;
+  }
+}
